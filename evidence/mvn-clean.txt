@@ -1,0 +1,15 @@
+> mvn clean
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------< com.employeemanagement:employee-management-system >----------
+[INFO] Building employee-management-system 1.0.0
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ employee-management-system ---
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  0.674 s
+[INFO] Finished at: 2026-12-24T10:11:50+05:00
+[INFO] ------------------------------------------------------------------------
