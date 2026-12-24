@@ -1,0 +1,22 @@
+SE423 Lab Task 11: Employee Management System
+
+1. Complete Maven project
+   This folder (pom.xml and src/)
+
+2. JUnit test cases
+   src/test/java/com/employeemanagement/EmployeeTest.java
+
+3. GitHub repository link
+   https://github.com/tughral1/se423-employee-management-system
+
+4. GitHub Actions workflow file
+   .github/workflows/maven-ci.yml
+
+5. Screenshots (evidence/)
+   Maven execution:     mvn-clean.png, mvn-compile.png, mvn-package.png
+   Test results:        mvn-test.png
+   Pipeline failure:    ci-2-failure.png
+                        https://github.com/tughral1/se423-employee-management-system/actions/runs/51516203946
+   Pipeline recovered:  ci-3-recovered.png
+                        https://github.com/tughral1/se423-employee-management-system/actions/runs/51516208181
+   All pipeline runs:   ci-1-all-runs.png

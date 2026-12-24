@@ -7,9 +7,10 @@
 [INFO] --------------------------------[ jar ]---------------------------------
 [INFO] 
 [INFO] --- clean:3.2.0:clean (default-clean) @ employee-management-system ---
+[INFO] Deleting D:\Research Repo\Workspace\labs\SCD\Lab11-EmployeeManagement\target
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  0.674 s
-[INFO] Finished at: 2026-12-24T10:11:50+05:00
+[INFO] Total time:  0.255 s
+[INFO] Finished at: 2026-12-24T10:14:12+05:00
 [INFO] ------------------------------------------------------------------------
